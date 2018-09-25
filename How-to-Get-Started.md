@@ -2,12 +2,12 @@ How to Get Started
 ==================
 
 1. Make some space in your local file tree for the source tree:
-    * `mkdir /home/juser/git/`
+    * `mkdir /home/jdoe/git/`
 
 1. Get a copy of the code by cloning:
-    * `cd /home/juser/git/`
-    * `git clone gitlab@repositories.arlut.utexas.edu:sgl/gpstk.git`
-    * The result with be `/home/juser/git/gpstk/`
+    * `cd /home/jdoe/git/`
+    * `git clone https://github.com/SGL-UT/GPSTk.git`
+    * The result with be `/home/jdoe/git/gpstk/`
 
 1. List the branches:
     * `git branch`
