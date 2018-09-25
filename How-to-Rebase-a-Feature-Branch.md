@@ -6,7 +6,7 @@ Simple Recipe:
 2. Merge instead.
 
 Detailed Recipe:
-1. The Golden Rule of Rebase: Never rebase after your have shared the branch with others
+1. The Golden Rule of Rebase: Never rebase after you have shared the branch with others
    * It is far too easy to screw things up if you rebase on a "public" branch, i.e. one visible to others
    * If you have never pushed the feature branch, then it's okay to rebase
    * After you have shared, always do a merge, not a rebase
