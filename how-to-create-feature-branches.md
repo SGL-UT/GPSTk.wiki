@@ -1,7 +1,7 @@
 HOWTO Create a Feature Branch
 =============================
 
-This assumes you already have a clone of the repos in question.
+This assumes you already have a clone of the repo in question.
 
 Simple recipe:
 1. Update master branch `git checkout master; git pull origin/master`
@@ -23,7 +23,7 @@ Detailed recipe:
    * `echo "Hello World" > README.txt`
    * `git add README.txt`
    * `git commit README.txt -m "Documentation, initial commit of README file"`
-1. Push your feature branch up to the Gitlab server and set-up local tracking
+1. Push your feature branch up to the Github GPSTk repo and set-up local tracking
    * `git push -u origin issue_99`
 1. Confirm that your new feature branch is present
    * `git branch -av`
