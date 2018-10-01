@@ -5,7 +5,7 @@
 * GPSTk provides a foundation for other toolkits.
     * Many of the C++ libraries and apps and the python bindings in SGLTk link against GPSTk
     * GPSTk does not and should not depend on anything in SGLTk.
-* [Official GPSTk Website](http://www.gpstk.org/bin/view/Documentation/WebHome for more information)
+* [Official GPSTk Website](http://www.gpstk.org/bin/view/Documentation/WebHome) for more information
 
 # GPSTk Getting Started
 * [How to Decide if your code should be moved into GPSTk](https://github.com/SGL-UT/GPSTk/wiki/Code-entrance-criteria)
